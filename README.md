@@ -13,7 +13,7 @@ Flappy Birdy is a 2D arcade game made in Unity and inspired by Flappy Bird. Guid
 3. Run the .exe file.
 4. Press Space to flap and avoid the obstacles.
 
-#How to Install
+## How to Install
 1. go to "https://github.com/Keshav-narayan270808/Flappy-Birdy/releases/tag/Flappy-Birdy"
 2. Download the zip files and extract them to find the .exe flie and run the game !! :D
 
